@@ -38,7 +38,7 @@ None were needed for my design as there were no tight fits, the only test piece 
 
 6. Video Presentation -
  
-[Video Link Here](
+[Video Link Here](https://github.com/AustinW-UNCC/Lab-Portfolio-MEGR2157/blob/main/aee08290-08ed-12c4-d665-0d776e952fd5_custom.mp4)
 
 8. Documentation -
 
