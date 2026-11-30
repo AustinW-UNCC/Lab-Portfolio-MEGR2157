@@ -102,7 +102,9 @@ The parametric design that I chose to work with was the box size for the tags an
 
 <img width="592" height="259" alt="image" src="https://github.com/user-attachments/assets/a40cb614-204f-40c8-b2b8-65ae0e2e6e7d" />
 
+6. Final Video:
 
+[Final Video Here](https://github.com/AustinW-UNCC/Lab-Portfolio-MEGR2157/blob/main/dae72d22-edbb-2769-ecd2-a2fdb2e2175e_custom.mp4)
 
 
 
